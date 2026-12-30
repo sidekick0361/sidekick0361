@@ -10,7 +10,6 @@ I'm **Andrew Liu**, a senior full-stack engineer and UX/UI strategist transformi
 <p>
   <a href="https://github.com/sidekick0361"><img height="24" src="https://img.shields.io/badge/GitHub-sidekick0361-2a2f3a?style=flat-square&logo=github&logoColor=eae5db&labelColor=2a2f3a" alt="GitHub: sidekick0361" /></a>
   <img height="24" src="https://img.shields.io/badge/7%2B%20years%20of%20professional%20work-2a2f3a?style=flat-square" alt="7+ years of professional work" />
-  <img height="24" src="https://img.shields.io/badge/Cypress%2C%20California-2a2f3a?style=flat-square" alt="Cypress, California" />
   <img height="24" src="https://img.shields.io/badge/Open%20to%20AI%20%26%20SaaS%20work-2b3ff2?style=flat-square" alt="Open to AI and SaaS work" />
 </p>
 
@@ -171,7 +170,10 @@ I'm **Andrew Liu**, a senior full-stack engineer and UX/UI strategist transformi
 
 ## From first plan to long-term improvement
 
-<img src="./assets/process.jpg" width="100%" alt="Six stages: plan, architect, develop, integrate, deploy, improve." />
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/process-phone.jpg" />
+  <img src="./assets/process.jpg" width="100%" alt="A stack of plates that gains one blue layer at each of six stages. Plan: what the business and its users need. Architect: the structure it all stands on. Develop: interface and system, together. Integrate: connected to the services around it. Deploy: in front of people, repeatably. Improve: looked after long past launch." />
+</picture>
 
 > Build useful, reliable, and scalable software that solves real business problems.
 

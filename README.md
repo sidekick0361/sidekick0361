@@ -41,82 +41,82 @@ I'm **Andrew Liu**, a senior full-stack engineer and UX/UI strategist transformi
   <tr>
     <th align="left" valign="top">AI and automation</th>
     <td>
-      <img height="24" src="https://img.shields.io/badge/AI-2a2f3a?style=flat-square" alt="AI" />
-      <img height="24" src="https://img.shields.io/badge/LLM-2a2f3a?style=flat-square" alt="LLM" />
-      <img height="24" src="https://img.shields.io/badge/OpenAI-2a2f3a?style=flat-square" alt="OpenAI" />
-      <img height="24" src="https://img.shields.io/badge/Claude-2a2f3a?style=flat-square&logo=claude&logoColor=eae5db" alt="Claude" />
-      <img height="24" src="https://img.shields.io/badge/Gemini-2a2f3a?style=flat-square&logo=googlegemini&logoColor=eae5db" alt="Gemini" />
-      <img height="24" src="https://img.shields.io/badge/LangChain-2a2f3a?style=flat-square&logo=langchain&logoColor=eae5db" alt="LangChain" />
-      <img height="24" src="https://img.shields.io/badge/LangGraph-2a2f3a?style=flat-square&logo=langgraph&logoColor=eae5db" alt="LangGraph" />
-      <img height="24" src="https://img.shields.io/badge/RAG-2a2f3a?style=flat-square" alt="RAG" />
-      <img height="24" src="https://img.shields.io/badge/Vector%20Database-2a2f3a?style=flat-square" alt="Vector Database" />
-      <img height="24" src="https://img.shields.io/badge/Pinecone-2a2f3a?style=flat-square" alt="Pinecone" />
-      <img height="24" src="https://img.shields.io/badge/Supabase%20Vector-2a2f3a?style=flat-square&logo=supabase&logoColor=eae5db" alt="Supabase Vector" />
+      <img height="24" src="https://img.shields.io/badge/AI-2b3ff2?style=flat-square" alt="AI" />
+      <img height="24" src="https://img.shields.io/badge/LLM-4f46e5?style=flat-square" alt="LLM" />
+      <img height="24" src="https://img.shields.io/badge/OpenAI-108467?style=flat-square" alt="OpenAI" />
+      <img height="24" src="https://img.shields.io/badge/Claude-af6147?style=flat-square&logo=claude&logoColor=ffffff" alt="Claude" />
+      <img height="24" src="https://img.shields.io/badge/Gemini-826ba3?style=flat-square&logo=googlegemini&logoColor=ffffff" alt="Gemini" />
+      <img height="24" src="https://img.shields.io/badge/LangChain-7fc8ff?style=flat-square&logo=langchain&logoColor=222222" alt="LangChain" />
+      <img height="24" src="https://img.shields.io/badge/LangGraph-7fc8ff?style=flat-square&logo=langgraph&logoColor=222222" alt="LangGraph" />
+      <img height="24" src="https://img.shields.io/badge/RAG-7c3aed?style=flat-square" alt="RAG" />
+      <img height="24" src="https://img.shields.io/badge/Vector%20Database-0e7490?style=flat-square" alt="Vector Database" />
+      <img height="24" src="https://img.shields.io/badge/Pinecone-1c17ff?style=flat-square" alt="Pinecone" />
+      <img height="24" src="https://img.shields.io/badge/Supabase%20Vector-6ee7b7?style=flat-square&logo=supabase&logoColor=222222" alt="Supabase Vector" />
     </td>
   </tr>
   <tr>
     <th align="left" valign="top">Frontend</th>
     <td>
-      <img height="24" src="https://img.shields.io/badge/Next.js-2a2f3a?style=flat-square&logo=nextdotjs&logoColor=eae5db" alt="Next.js" />
-      <img height="24" src="https://img.shields.io/badge/React-2a2f3a?style=flat-square&logo=react&logoColor=eae5db" alt="React" />
-      <img height="24" src="https://img.shields.io/badge/TypeScript-2a2f3a?style=flat-square&logo=typescript&logoColor=eae5db" alt="TypeScript" />
-      <img height="24" src="https://img.shields.io/badge/JavaScript-2a2f3a?style=flat-square&logo=javascript&logoColor=eae5db" alt="JavaScript" />
-      <img height="24" src="https://img.shields.io/badge/Tailwind%20CSS-2a2f3a?style=flat-square&logo=tailwindcss&logoColor=eae5db" alt="Tailwind CSS" />
+      <img height="24" src="https://img.shields.io/badge/Next.js-eae5db?style=flat-square&logo=nextdotjs&logoColor=222222" alt="Next.js" />
+      <img height="24" src="https://img.shields.io/badge/React-61dafb?style=flat-square&logo=react&logoColor=222222" alt="React" />
+      <img height="24" src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=ffffff" alt="TypeScript" />
+      <img height="24" src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=222222" alt="JavaScript" />
+      <img height="24" src="https://img.shields.io/badge/Tailwind%20CSS-067f93?style=flat-square&logo=tailwindcss&logoColor=ffffff" alt="Tailwind CSS" />
     </td>
   </tr>
   <tr>
     <th align="left" valign="top">Backend</th>
     <td>
-      <img height="24" src="https://img.shields.io/badge/Node.js-2a2f3a?style=flat-square&logo=nodedotjs&logoColor=eae5db" alt="Node.js" />
-      <img height="24" src="https://img.shields.io/badge/Python-2a2f3a?style=flat-square&logo=python&logoColor=eae5db" alt="Python" />
-      <img height="24" src="https://img.shields.io/badge/FastAPI-2a2f3a?style=flat-square&logo=fastapi&logoColor=eae5db" alt="FastAPI" />
-      <img height="24" src="https://img.shields.io/badge/Django-2a2f3a?style=flat-square&logo=django&logoColor=eae5db" alt="Django" />
-      <img height="24" src="https://img.shields.io/badge/C%23-2a2f3a?style=flat-square&logo=dotnet&logoColor=eae5db" alt="C#" />
-      <img height="24" src="https://img.shields.io/badge/.NET-2a2f3a?style=flat-square&logo=dotnet&logoColor=eae5db" alt=".NET" />
-      <img height="24" src="https://img.shields.io/badge/Laravel-2a2f3a?style=flat-square&logo=laravel&logoColor=eae5db" alt="Laravel" />
-      <img height="24" src="https://img.shields.io/badge/Go-2a2f3a?style=flat-square&logo=go&logoColor=eae5db" alt="Go" />
+      <img height="24" src="https://img.shields.io/badge/Node.js-2d842d?style=flat-square&logo=nodedotjs&logoColor=ffffff" alt="Node.js" />
+      <img height="24" src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=ffffff" alt="Python" />
+      <img height="24" src="https://img.shields.io/badge/FastAPI-008274?style=flat-square&logo=fastapi&logoColor=ffffff" alt="FastAPI" />
+      <img height="24" src="https://img.shields.io/badge/Django-0f6b47?style=flat-square&logo=django&logoColor=ffffff" alt="Django" />
+      <img height="24" src="https://img.shields.io/badge/C%23-9b4f96?style=flat-square&logo=dotnet&logoColor=ffffff" alt="C#" />
+      <img height="24" src="https://img.shields.io/badge/.NET-512bd4?style=flat-square&logo=dotnet&logoColor=ffffff" alt=".NET" />
+      <img height="24" src="https://img.shields.io/badge/Laravel-e2291c?style=flat-square&logo=laravel&logoColor=ffffff" alt="Laravel" />
+      <img height="24" src="https://img.shields.io/badge/Go-0080a0?style=flat-square&logo=go&logoColor=ffffff" alt="Go" />
     </td>
   </tr>
   <tr>
     <th align="left" valign="top">Databases and data</th>
     <td>
-      <img height="24" src="https://img.shields.io/badge/PostgreSQL-2a2f3a?style=flat-square&logo=postgresql&logoColor=eae5db" alt="PostgreSQL" />
-      <img height="24" src="https://img.shields.io/badge/Supabase-2a2f3a?style=flat-square&logo=supabase&logoColor=eae5db" alt="Supabase" />
-      <img height="24" src="https://img.shields.io/badge/MongoDB-2a2f3a?style=flat-square&logo=mongodb&logoColor=eae5db" alt="MongoDB" />
-      <img height="24" src="https://img.shields.io/badge/Redis-2a2f3a?style=flat-square&logo=redis&logoColor=eae5db" alt="Redis" />
-      <img height="24" src="https://img.shields.io/badge/Prisma-2a2f3a?style=flat-square&logo=prisma&logoColor=eae5db" alt="Prisma" />
-      <img height="24" src="https://img.shields.io/badge/Firebase-2a2f3a?style=flat-square&logo=firebase&logoColor=eae5db" alt="Firebase" />
+      <img height="24" src="https://img.shields.io/badge/PostgreSQL-4169e1?style=flat-square&logo=postgresql&logoColor=ffffff" alt="PostgreSQL" />
+      <img height="24" src="https://img.shields.io/badge/Supabase-6ee7b7?style=flat-square&logo=supabase&logoColor=222222" alt="Supabase" />
+      <img height="24" src="https://img.shields.io/badge/MongoDB-39833a?style=flat-square&logo=mongodb&logoColor=ffffff" alt="MongoDB" />
+      <img height="24" src="https://img.shields.io/badge/Redis-dc382d?style=flat-square&logo=redis&logoColor=ffffff" alt="Redis" />
+      <img height="24" src="https://img.shields.io/badge/Prisma-5a67d8?style=flat-square&logo=prisma&logoColor=ffffff" alt="Prisma" />
+      <img height="24" src="https://img.shields.io/badge/Firebase-ffca28?style=flat-square&logo=firebase&logoColor=222222" alt="Firebase" />
     </td>
   </tr>
   <tr>
     <th align="left" valign="top">APIs and integrations</th>
     <td>
-      <img height="24" src="https://img.shields.io/badge/REST%20API-2a2f3a?style=flat-square" alt="REST API" />
-      <img height="24" src="https://img.shields.io/badge/GraphQL-2a2f3a?style=flat-square&logo=graphql&logoColor=eae5db" alt="GraphQL" />
-      <img height="24" src="https://img.shields.io/badge/Webhooks-2a2f3a?style=flat-square" alt="Webhooks" />
-      <img height="24" src="https://img.shields.io/badge/Stripe-2a2f3a?style=flat-square&logo=stripe&logoColor=eae5db" alt="Stripe" />
-      <img height="24" src="https://img.shields.io/badge/CRM-2a2f3a?style=flat-square" alt="CRM" />
-      <img height="24" src="https://img.shields.io/badge/Automation-2a2f3a?style=flat-square" alt="Automation" />
-      <img height="24" src="https://img.shields.io/badge/SaaS%20Integrations-2a2f3a?style=flat-square" alt="SaaS Integrations" />
+      <img height="24" src="https://img.shields.io/badge/REST%20API-02569b?style=flat-square" alt="REST API" />
+      <img height="24" src="https://img.shields.io/badge/GraphQL-e10098?style=flat-square&logo=graphql&logoColor=ffffff" alt="GraphQL" />
+      <img height="24" src="https://img.shields.io/badge/Webhooks-c73a63?style=flat-square" alt="Webhooks" />
+      <img height="24" src="https://img.shields.io/badge/Stripe-635bff?style=flat-square&logo=stripe&logoColor=ffffff" alt="Stripe" />
+      <img height="24" src="https://img.shields.io/badge/CRM-2563eb?style=flat-square" alt="CRM" />
+      <img height="24" src="https://img.shields.io/badge/Automation-af6106?style=flat-square" alt="Automation" />
+      <img height="24" src="https://img.shields.io/badge/SaaS%20Integrations-4f46e5?style=flat-square" alt="SaaS Integrations" />
     </td>
   </tr>
   <tr>
     <th align="left" valign="top">Cloud and DevOps</th>
     <td>
-      <img height="24" src="https://img.shields.io/badge/AWS-2a2f3a?style=flat-square" alt="AWS" />
-      <img height="24" src="https://img.shields.io/badge/Azure-2a2f3a?style=flat-square" alt="Azure" />
-      <img height="24" src="https://img.shields.io/badge/Docker-2a2f3a?style=flat-square&logo=docker&logoColor=eae5db" alt="Docker" />
-      <img height="24" src="https://img.shields.io/badge/Vercel-2a2f3a?style=flat-square&logo=vercel&logoColor=eae5db" alt="Vercel" />
-      <img height="24" src="https://img.shields.io/badge/CI%2FCD-2a2f3a?style=flat-square" alt="CI/CD" />
-      <img height="24" src="https://img.shields.io/badge/GitHub%20Actions-2a2f3a?style=flat-square&logo=githubactions&logoColor=eae5db" alt="GitHub Actions" />
+      <img height="24" src="https://img.shields.io/badge/AWS-ffac33?style=flat-square" alt="AWS" />
+      <img height="24" src="https://img.shields.io/badge/Azure-0078d4?style=flat-square" alt="Azure" />
+      <img height="24" src="https://img.shields.io/badge/Docker-1d63ed?style=flat-square&logo=docker&logoColor=ffffff" alt="Docker" />
+      <img height="24" src="https://img.shields.io/badge/Vercel-eae5db?style=flat-square&logo=vercel&logoColor=222222" alt="Vercel" />
+      <img height="24" src="https://img.shields.io/badge/CI%2FCD-1a7f37?style=flat-square" alt="CI/CD" />
+      <img height="24" src="https://img.shields.io/badge/GitHub%20Actions-1b74db?style=flat-square&logo=githubactions&logoColor=ffffff" alt="GitHub Actions" />
     </td>
   </tr>
   <tr>
     <th align="left" valign="top">Mobile</th>
     <td>
-      <img height="24" src="https://img.shields.io/badge/React%20Native-2a2f3a?style=flat-square&logo=react&logoColor=eae5db" alt="React Native" />
-      <img height="24" src="https://img.shields.io/badge/Expo-2a2f3a?style=flat-square&logo=expo&logoColor=eae5db" alt="Expo" />
-      <img height="24" src="https://img.shields.io/badge/Firebase-2a2f3a?style=flat-square&logo=firebase&logoColor=eae5db" alt="Firebase" />
+      <img height="24" src="https://img.shields.io/badge/React%20Native-61dafb?style=flat-square&logo=react&logoColor=222222" alt="React Native" />
+      <img height="24" src="https://img.shields.io/badge/Expo-eae5db?style=flat-square&logo=expo&logoColor=222222" alt="Expo" />
+      <img height="24" src="https://img.shields.io/badge/Firebase-ffca28?style=flat-square&logo=firebase&logoColor=222222" alt="Firebase" />
     </td>
   </tr>
 </table>

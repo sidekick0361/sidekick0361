@@ -171,8 +171,8 @@ I'm **Andrew Liu**, a senior full-stack engineer and UX/UI strategist transformi
 ## From first plan to long-term improvement
 
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/process-phone.jpg" />
-  <img src="./assets/process.jpg" width="100%" alt="A stack of plates that gains one blue layer at each of six stages. Plan: what the business and its users need. Architect: the structure it all stands on. Develop: interface and system, together. Integrate: connected to the services around it. Deploy: in front of people, repeatably. Improve: looked after long past launch." />
+  <source media="(max-width: 600px)" srcset="./assets/stages-phone.jpg" />
+  <img src="./assets/stages.jpg" width="100%" alt="A stack of plates that gains one blue layer at each of six stages. Plan: what the business and its users need. Architect: the structure it all stands on. Develop: interface and system, together. Integrate: connected to the services around it. Deploy: in front of people, repeatably. Improve: looked after long past launch." />
 </picture>
 
 > Build useful, reliable, and scalable software that solves real business problems.

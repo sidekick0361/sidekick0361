@@ -126,6 +126,7 @@ I'm **Andrew Liu**, a senior full-stack engineer and UX/UI strategist transformi
 <table>
   <tr>
     <td width="50%" valign="top">
+      <img src="./assets/ai.jpg" width="100%" alt="A curved row of ivory plates with one cobalt blue plate raised above the rest" />
       <h3>AI and automation</h3>
       <p>AI-powered systems that are practical, maintainable and ready for real users.</p>
       <ul>
@@ -137,6 +138,7 @@ I'm **Andrew Liu**, a senior full-stack engineer and UX/UI strategist transformi
       </ul>
     </td>
     <td width="50%" valign="top">
+      <img src="./assets/backend.jpg" width="100%" alt="Three towers of ivory plates joined by cobalt blue bridges" />
       <h3>Backend and cloud</h3>
       <p>Backend systems built for structure, security, performance and maintainability.</p>
       <ul>
